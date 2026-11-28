@@ -4,8 +4,7 @@
 ### 🚀 Frontend Web Developer  |  ⚛️ React.js  |  ☁️ AWS Cloud Enthusiast
 📍 **Pune, Maharashtra, India** 🇮🇳
 
-[![LinkedIn](https://demolab.com)](https://linkedin.com)
-[![Email](https://demolab.com)](mailto:jyotiwork256@gmail.com)
+
 
 </div>
 
