@@ -1,66 +1,48 @@
-<!-- Animated Header Banner -->
-<img width="100%" src="https://vercel.app|%20React.js%20|%20AWS%20Cloud%20Enthusiast&descAlignY=60&descSize=18"/>
+<div align="center">
 
-<!-- Typing Animation -->
-<p align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</p>
+# ✨ Jyoti Gaikwad ✨
+### 🚀 Frontend Web Developer  |  ⚛️ React.js  |  ☁️ AWS Cloud Enthusiast
+📍 **Pune, Maharashtra, India** 🇮🇳
 
-<br/>
+[![LinkedIn](https://demolab.com)](https://linkedin.com)
+[![Email](https://demolab.com)](mailto:jyotiwork256@gmail.com)
 
-<!-- About Me Section with Side GIF -->
-<img align="right" width="280" src="https://giphy.com" alt="Coding GIF" />
+</div>
+
+---
 
 ### 👩‍💻 About Me
 
-- 🔭 Currently building interactive web apps using **React.js & REST APIs**
-- 🌱 Learning **AWS Cloud Services** and modern frontend architecture
-- 📍 Based in **Pune, Maharashtra, India** 🇮🇳
-- 💡 Passionate about clean UI, responsive design, and continuous learning
-- 📫 Reach me at: **jyotiwork256@gmail.com**
+> *"Passionate about turning ideas into clean, responsive, and user-friendly web applications."*
 
-<br/>
-
-<!-- Social Connect Badges -->
-### 🌐 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:jyotiwork256@gmail.com">
-    <img src="https://shields.io" alt="Gmail"/>
-  </a>
-  <a href="https://github.com" target="_blank">
-    <img src="https://shields.io" alt="GitHub"/>
-  </a>
-</p>
-
-<br/>
+* 🔭 **Currently Working On:** Interactive frontend projects using **React.js & REST APIs**
+* 🌱 **Currently Learning:** **AWS Cloud Fundamentals** and modern JavaScript
+* 💡 **Interests:** Web Design, Cloud Computing, and UI/UX
+* 📫 **Get in Touch:** **jyotiwork256@gmail.com**
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ My Tech Stack & Skills
 
-<p align="left">
-  <img src="https://shields.io" alt="HTML5"/>
-  <img src="https://shields.io" alt="CSS3"/>
-  <img src="https://shields.io" alt="JavaScript"/>
-  <img src="https://shields.io" alt="React"/>
-  <img src="https://shields.io" alt="AWS"/>
-  <img src="https://shields.io" alt="REST API"/>
-  <img src="https://shields.io" alt="Git"/>
-  <img src="https://shields.io" alt="VS Code"/>
-</p>
+```text
+Frontend Development  :  HTML5  •  CSS3  •  JavaScript (ES6+)  •  React.js
+Cloud & APIs          :  AWS Cloud Practitioner  •  REST API Integration
+Developer Tools       :  Git  •  GitHub  •  VS Code  •  Chrome DevTools
+```
 
 ---
 
-### 📊 GitHub Analytics
+### 🌟 Highlighted Projects
 
-<p align="center">
-  <img height="170" src="https://vercel.app" alt="GitHub Stats" />
-  <img height="170" src="https://vercel.app" alt="Top Languages" />
-</p>
+| Project Name | Description | Tech Used |
+| :--- | :--- | :--- |
+| 🌦️ **Weather Forecasting App** | Live weather updates based on city search | `HTML` `CSS` `JavaScript` `API` |
+| 🏏 **IPL Cricket Dashboard** | Interactive team stats & match analytics dashboard | `React.js` `JavaScript` |
+| 🛒 **Online Store Project** | Modern responsive e-commerce product showcase | `HTML5` `CSS3` |
+| 🚩 **Shivaji Maharaj Website** | Historical & informational tribute web page | `HTML5` `CSS3` |
 
-<!-- Animated Footer -->
-<img width="100%" src="https://vercel.app"/>
+---
+
+<div align="center">
+  <b>⭐ Thanks for visiting my profile! Feel free to explore my repositories below. ⭐</b>
+</div>
